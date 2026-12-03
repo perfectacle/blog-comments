@@ -194,7 +194,7 @@ importers:
     dependencies:
       '@waline/vercel':
         specifier: 1.43.8
-        version: 1.43.8(@noble/hashes@1.8.0)(@types/node@26.6.6)(aws4@1.13.2)(debug@4.4.3)
+        version: 1.43.8(@noble/hashes@1.8.0)(@types/node@26.6.11)(aws4@1.13.2)(debug@4.4.3)
     devDependencies:
       '@iconify-json/noto':
         specifier: 1.2.9
@@ -221,8 +221,8 @@ packages:
     resolution: {integrity: sha512-304gsbbGVmQc+cNGHzwHBlqepYdWLKj3VXCQBGt/EGcV7PUPfKI7kAUNW1FZEOCwlQiLvQjg1JEaAlRQ616h+Q==}
     engines: {node: '>=6.9.0'}
 
-  '@bramus/specificity@2.4.4':
-    resolution: {integrity: sha512-TRvTbeibL1ORTXe5NbH+9XUZdbjns55AmFfg8BroI1Ge13CqNF58Txg3Zd/+gjUCSh0ROHqJ1qJfnoX2MAxUZg==}
+  '@bramus/specificity@2.4.5':
+    resolution: {integrity: sha512-TWjoxMCb5z1j19ZAVlGIkRkoq22F9F1+s+sTcJcw3GN+sEj/ZhWD+PPyol0feaRGZyajOA22FTCv95Ow26i6iA==}
     hasBin: true
 
   '@cloudbase/adapter-interface@0.7.2':
@@ -484,8 +484,8 @@ packages:
   '@types/cookiejar@2.1.5':
     resolution: {integrity: sha512-he+DHOWReW0nghN24E1WUqM0efK4kI9oTqDm6XmK8ZPe2djZ90BSNdGnIyCLzCPw7/pogPlGbzI2wHGGmi4O/Q==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@types/superagent@4.1.24':
     resolution: {integrity: sha512-mEafCgyKiMFin24SDzWN7yAADt4gt6YawFiNMp0QS5ZPboORfyxFt0s3VzJKhTaKg9py/4FUmrHLTNfJKt9Rbw==}
@@ -1873,11 +1873,11 @@ packages:
     resolution: {integrity: sha512-KsFvLJp7r4sU7VqzicNx/mIEZeZhOxJ6F7uRKBwTEPTFnOMw2/7QsRL/usRnL/Zt0lKHMyKJh/xhq5Mo9Eb7AA==}
     engines: {node: '>=18.0.0'}
 
-  tldts-core@7.5.5:
-    resolution: {integrity: sha512-rEJz/8cJFY/bdF354gl14yxavbrIbvM+FcbkYVQ6CSCMQTJdUFUIm39TTWSiGPvcpQh7/F6qHrD3SkwwdgtDCw==}
+  tldts-core@7.6.1:
+    resolution: {integrity: sha512-FzTCzmZVba1BJVZQJTGVfaRUV5dxPNV4nQZZuFrSitnsXS3k81XyDBhOUzB9/41cyVKdt2TW3YfIv9KKCBMMXg==}
 
-  tldts@7.5.5:
-    resolution: {integrity: sha512-Hy6IImaWALzJOgCIss4gIFi4G0M9lqk95pFKCUVxQPZw+biZ1Pv6f28JpYgahpJB+BufA0HYsIU/aP/WIx3KRg==}
+  tldts@7.6.1:
+    resolution: {integrity: sha512-+q5zzJwjNwBPQV30jnqIaQMeZ/nQfc790uMq1vDj3kCGKNfokh+HYfwtd1d80OdSPNVS+mHV8vMd+yDtlK/+mQ==}
     hasBin: true
 
   toidentifier@1.0.1:
@@ -2061,7 +2061,7 @@ snapshots:
 
   '@babel/runtime@7.29.15': {}
 
-  '@bramus/specificity@2.4.4':
+  '@bramus/specificity@2.4.5':
     dependencies:
       css-tree: 3.2.1
 
@@ -2325,23 +2325,23 @@ snapshots:
 
   '@types/cookiejar@2.1.5': {}
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
   '@types/superagent@4.1.24':
     dependencies:
       '@types/cookiejar': 2.1.5
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
   '@types/trusted-types@2.0.7':
     optional: true
 
   '@types/ws@7.4.7':
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@waline/vercel@1.43.8(@noble/hashes@1.8.0)(@types/node@26.6.6)(aws4@1.13.2)(debug@4.4.3)':
+  '@waline/vercel@1.43.8(@noble/hashes@1.8.0)(@types/node@26.6.11)(aws4@1.13.2)(debug@4.4.3)':
     dependencies:
       '@cloudbase/node-sdk': 3.18.8(debug@4.4.3)
       '@koa/cors': 5.0.0
@@ -2373,7 +2373,7 @@ snapshots:
       think-logger3: 1.4.0
       think-model: 1.5.4
       think-model-mysql: 1.1.7
-      think-model-mysql2: 2.0.0(@types/node@26.6.6)
+      think-model-mysql2: 2.0.0(@types/node@26.6.11)
       think-model-postgresql: 1.1.10
       think-model-sqlite: 2.1.0
       think-mongo: 2.2.1(aws4@1.13.2)
@@ -2979,7 +2979,7 @@ snapshots:
     dependencies:
       '@asamuzakjp/css-color': 7.2.0
       '@asamuzakjp/dom-selector': 10.0.7
-      '@bramus/specificity': 2.4.4
+      '@bramus/specificity': 2.4.5
       '@csstools/css-syntax-patches-for-csstree': 1.1.17(css-tree@3.2.1)
       '@exodus/bytes': 1.16.0(@noble/hashes@1.8.0)
       css-tree: 3.2.1
@@ -3269,9 +3269,9 @@ snapshots:
 
   ms@2.1.3: {}
 
-  mysql2@3.24.6(@types/node@26.6.6):
+  mysql2@3.24.6(@types/node@26.6.11):
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       aws-ssl-profiles: 1.1.2
       generate-function: 2.3.1
       iconv-lite: 0.7.3
@@ -3787,12 +3787,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  think-model-mysql2@2.0.0(@types/node@26.6.6):
+  think-model-mysql2@2.0.0(@types/node@26.6.11):
     dependencies:
       think-debounce: 1.0.4
       think-helper: 1.3.1
       think-model-abstract: 1.6.5
-      think-mysql: think-mysql2@2.0.0(@types/node@26.6.6)
+      think-mysql: think-mysql2@2.0.0(@types/node@26.6.11)
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
@@ -3851,10 +3851,10 @@ snapshots:
       - mongodb-extjson
       - snappy
 
-  think-mysql2@2.0.0(@types/node@26.6.6):
+  think-mysql2@2.0.0(@types/node@26.6.11):
     dependencies:
       debug: 2.6.9
-      mysql: mysql2@3.24.6(@types/node@26.6.6)
+      mysql: mysql2@3.24.6(@types/node@26.6.11)
       think-debounce: 1.0.4
       think-helper: 1.3.1
       think-instance: 1.0.2
@@ -3943,11 +3943,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  tldts-core@7.5.5: {}
+  tldts-core@7.6.1: {}
 
-  tldts@7.5.5:
+  tldts@7.6.1:
     dependencies:
-      tldts-core: 7.5.5
+      tldts-core: 7.6.1
 
   toidentifier@1.0.1: {}
 
@@ -3958,7 +3958,7 @@ snapshots:
 
   tough-cookie@6.1.0:
     dependencies:
-      tldts: 7.5.5
+      tldts: 7.6.1
 
   tr46@7.0.0:
     dependencies:
