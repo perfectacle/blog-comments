@@ -194,7 +194,7 @@ importers:
     dependencies:
       '@waline/vercel':
         specifier: 1.43.9
-        version: 1.43.9(@noble/hashes@1.8.0)(@types/node@26.6.11)(aws4@1.13.2)(debug@4.4.3)
+        version: 1.43.9(@noble/hashes@1.8.2)(@types/node@26.6.11)(aws4@1.13.2)(debug@4.4.3)
     devDependencies:
       '@iconify-json/noto':
         specifier: 1.2.9
@@ -205,12 +205,12 @@ importers:
 
 packages:
 
-  '@babel/runtime-corejs3@7.29.16':
-    resolution: {integrity: sha512-ALHNgoSZtfUbaIw9UE/JM8+JA3wC1F+T9UPoeR16EHxBv2CXeEbwv3hywAWCBxFMzDbW/SvCvUj6Nyjv0hKMhQ==}
+  '@babel/runtime-corejs3@7.29.17':
+    resolution: {integrity: sha512-uVFtHb/aeMjhWljqV5jyvofoqbJ4ODQZJuCFnvxot49Fy8nx0r0NMSUnZZZmDV4np8d6VeVHAjM0lfcCeYv8Lw==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/runtime@7.29.16':
-    resolution: {integrity: sha512-LKBjGopxrQE0aFucNL69OyyyF143MOWUULEOftU3oCgyD35Sy84UUpVnt/sNvTb7ZmCyALSt7om+fojlW35zYQ==}
+  '@babel/runtime@7.29.17':
+    resolution: {integrity: sha512-CvlZdpED5dsu21yK0DfpXksJWt1zeW09lY49hp7P9cA5Qedx/QkwEs1PfluSJjijH9i94oT9LmtgGWlPY8ISzw==}
     engines: {node: '>=6.9.0'}
 
   '@cloudbase/adapter-interface@0.7.2':
@@ -219,8 +219,8 @@ packages:
   '@cloudbase/adapter-interface@0.8.0':
     resolution: {integrity: sha512-pOlyAw6o+jIY930CPf3TTcrnvp3lfEORXVkcgqNbKoDxtNvCE/B0RDw1Ba6o3hb+nlXaxPn0Ij3X8snd0vG0dQ==}
 
-  '@cloudbase/adapter-wx_mp@1.5.0':
-    resolution: {integrity: sha512-lV14OZgpW9uQ+cYomtIllqJn1M54UYVvzfUgA07mJ07qCrv7UlBPwDCiJO5U/sBr0I58VZTqeAXgogQua1bleg==}
+  '@cloudbase/adapter-wx_mp@1.5.1':
+    resolution: {integrity: sha512-Fid5AahNLEKpKxMHLptrBuPkPIcSf9ZpVbhi6u+YwUBGVd2a6O5yg/4mUAqwbMCdvUQj6WvExoRQt/PutUybjA==}
 
   '@cloudbase/ai@2.32.0':
     resolution: {integrity: sha512-/OA1P3u3fkZ3Qhw7j2Dhm5JFdVaiU5xDiugq03xvj/Ua036iT9BpImHyoscwh+w92ket7yc6TZcYVIN22hOGDg==}
@@ -404,8 +404,8 @@ packages:
       markdown-it:
         optional: true
 
-  '@noble/hashes@1.8.0':
-    resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
+  '@noble/hashes@1.8.2':
+    resolution: {integrity: sha512-VikVyIydzTgljeRv24Tm3dC6OlUzV9maz6WNtXgNsXXqSWsLggZ5SiVRjnIOuPIscCxpV/8PszvRW2mpsVgKBA==}
     engines: {node: ^14.21.3 || >=16}
 
   '@paralleldrive/cuid2@2.3.1':
@@ -554,8 +554,8 @@ packages:
   brace-expansion@1.1.22:
     resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
 
-  brace-expansion@5.1.0:
-    resolution: {integrity: sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==}
+  brace-expansion@5.1.4:
+    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
     engines: {node: 20 || >=22}
 
   bson@1.1.6:
@@ -842,8 +842,8 @@ packages:
   fast-safe-stringify@2.1.1:
     resolution: {integrity: sha512-W+KJc2dmILlPplD/H4K9l9LcAHAfPtP6BY84uVLXQ6Evcz9Lcg33Y2z1IVblT6xdY54PXYVHEv+0Wpq8Io6zkA==}
 
-  flatted@3.4.4:
-    resolution: {integrity: sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q==}
+  flatted@3.6.1:
+    resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
 
   follow-redirects@1.16.3:
     resolution: {integrity: sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==}
@@ -908,8 +908,8 @@ packages:
   getpass@0.1.7:
     resolution: {integrity: sha512-0fzj9JxOLfJ+XGLhR8ze3unN0KZCgZwiSSDz168VERjK8Wl8kVSdcu2kspd4s4wtAa1y/qrVRiAA0WclVsu0ng==}
 
-  glob@14.0.6:
-    resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
+  glob@14.0.8:
+    resolution: {integrity: sha512-w68coPgTFGTQL94gtdcEn5pStLRCySYfa4ixIAjvGPBt5mAsLGc4idY61sWUiy8SO3EfZ10UPzAgcnSikzYh7g==}
     engines: {node: 18 || 20 || >=22}
 
   glob@7.2.3:
@@ -1258,8 +1258,8 @@ packages:
     engines: {node: '>=4.0.0'}
     hasBin: true
 
-  minimatch@11.0.9:
-    resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -1311,8 +1311,8 @@ packages:
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
-  mysql2@3.24.6:
-    resolution: {integrity: sha512-enu73KhbAua2L3dIxjc6qg6ZJ7H3pt1BImZASWNWY5xSsmJ1ZuUPULTDGXgmJbI61vb+nJAG19IZclIq19UidQ==}
+  mysql2@3.26.1:
+    resolution: {integrity: sha512-oaKGziozCVXn3/UQyGIvtSqdWyjbPx04+7/p9QAWOmPkUVSirQpzYaiT6stQys2dOeakrHvM4q46YUXpmUkt8w==}
     engines: {node: '>= 8.0'}
     peerDependencies:
       '@types/node': '>= 8'
@@ -1323,10 +1323,6 @@ packages:
 
   mz@2.7.0:
     resolution: {integrity: sha512-z81GNO7nnYMEhrGh9LeymoE4+Yr0Wn5McHIZMK5cfQCl+NDX08sCZgUc9/6MHni9IWuFLm1Z3HTCXu2z9fN62Q==}
-
-  named-placeholders@1.1.6:
-    resolution: {integrity: sha512-Tz09sEL2EEuv5fFowm419c1+a/jSMiBjI9gHxVLrVdbUkkNUUfjsVYs9pVZu5oCon/kmRh9TfLEObFtkVxmY0w==}
-    engines: {node: '>=8.0.0'}
 
   negotiator@0.6.3:
     resolution: {integrity: sha512-+EUsqGPLsM+j/zdChZjsnX51g4XrHFOIXwfnCVPGlQk/k5giakcKsuxCObBRu6DSm9opw/O6slWbJdghQM4bBg==}
@@ -1339,8 +1335,8 @@ packages:
   node-schedule@1.3.3:
     resolution: {integrity: sha512-uF9Ubn6luOPrcAYKfsXWimcJ1tPFtQ8I85wb4T3NgJQrXazEzojcFZVk46ZlLHby3eEJChgkV/0T689IsXh2Gw==}
 
-  nodemailer@10.6.1:
-    resolution: {integrity: sha512-d7kfFfS/tR4Aca+SBvRaQ+MXKNv7d2JiRe5TxaRcFT/kYMh4GGPnW9aKksTIEvyEbA7d/7HYWE4YPDEHxzJj/g==}
+  nodemailer@10.6.4:
+    resolution: {integrity: sha512-uyC6SAynzDI8ANWhtOHb0crABGYgcCGXDLaavYYIH/NqL8upzRfAL/SW8LXPPx93JVFAqKMV6TFTPTc1HfRvxQ==}
     engines: {node: '>=20.0.0'}
 
   number-is-nan@1.0.1:
@@ -1639,8 +1635,8 @@ packages:
     resolution: {integrity: sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==}
     engines: {node: '>= 10.x'}
 
-  sql-escaper@1.10.0:
-    resolution: {integrity: sha512-VUdatKvOeFF4AWButQ2W0PhQ0qM2Umd30K4FojOsl/7NpW0Wu0NhRbzIQGoP+/4tjgjuXeGei+WZ6mvCTajcvw==}
+  sql-escaper@1.10.3:
+    resolution: {integrity: sha512-X0fuDP95fXheQgq5AH0QwMQi8gQzcxioWIYft3SJLvJaCdSNAHkHQ6pPEKYQc/F6BnJpz+ybPYMNBSFEM7V7sw==}
     engines: {bun: '>=1.0.0', deno: '>=2.0.0', node: '>=12.0.0'}
 
   sqlstring@2.3.1:
@@ -1818,11 +1814,11 @@ packages:
     resolution: {integrity: sha512-KsFvLJp7r4sU7VqzicNx/mIEZeZhOxJ6F7uRKBwTEPTFnOMw2/7QsRL/usRnL/Zt0lKHMyKJh/xhq5Mo9Eb7AA==}
     engines: {node: '>=18.0.0'}
 
-  tldts-core@7.6.3:
-    resolution: {integrity: sha512-HjQiEhyxofqR2GM1cOp8CSwMYoKpmz/guhmZniTUayo7W/8d6uXebMelNanMFwRz0jKcMIprTzQDLuPdDyTBNA==}
+  tldts-core@7.6.6:
+    resolution: {integrity: sha512-WcgEuYSUY9eVtmGxUBFaKiTsjagUcZnyJJQMcP8db+s4jVItviIr6xScEoXHYrncORvePkWp+1r2jINTAJ/v4g==}
 
-  tldts@7.6.3:
-    resolution: {integrity: sha512-x/ocO0PagQVYQHoAk19SsR9j/ylnRLU82sugMUl9eGdHGHgw46NLzopvcYDUCW/kgVFwJe/syU9dMjbrS2e5cQ==}
+  tldts@7.6.6:
+    resolution: {integrity: sha512-adv1gIMp9hXM1LDU2qSVPNvU40sORbc3GFqxN8cyc/dIqEIyOyCrdUu/rTRtnajqbIJtOHcq7To5roZvMymKxw==}
     hasBin: true
 
   toidentifier@1.0.1:
@@ -1871,8 +1867,8 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
-  undici@8.14.0:
-    resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
   universalify@0.1.2:
@@ -1985,17 +1981,17 @@ packages:
 
 snapshots:
 
-  '@babel/runtime-corejs3@7.29.16':
+  '@babel/runtime-corejs3@7.29.17':
     dependencies:
       core-js-pure: 3.51.0
 
-  '@babel/runtime@7.29.16': {}
+  '@babel/runtime@7.29.17': {}
 
   '@cloudbase/adapter-interface@0.7.2': {}
 
   '@cloudbase/adapter-interface@0.8.0': {}
 
-  '@cloudbase/adapter-wx_mp@1.5.0':
+  '@cloudbase/adapter-wx_mp@1.5.1':
     dependencies:
       '@cloudbase/adapter-interface': 0.8.0
       web-streams-polyfill: 4.5.1
@@ -2011,7 +2007,7 @@ snapshots:
   '@cloudbase/app@2.32.0(@cloudbase/signature-nodejs@2.2.2)(jsonwebtoken@9.0.3)':
     dependencies:
       '@cloudbase/adapter-interface': 0.7.2
-      '@cloudbase/adapter-wx_mp': 1.5.0
+      '@cloudbase/adapter-wx_mp': 1.5.1
       '@cloudbase/types': 2.32.0
       '@cloudbase/utilities': 2.32.0
     optionalDependencies:
@@ -2066,14 +2062,14 @@ snapshots:
 
   '@cloudbase/wx-cloud-client-sdk@1.8.11':
     dependencies:
-      '@cloudbase/adapter-wx_mp': 1.5.0
+      '@cloudbase/adapter-wx_mp': 1.5.1
       core-js-pure: 3.51.0
 
   '@dual-bundle/import-meta-resolve@4.2.1': {}
 
-  '@exodus/bytes@1.16.0(@noble/hashes@1.8.0)':
+  '@exodus/bytes@1.16.0(@noble/hashes@1.8.2)':
     optionalDependencies:
-      '@noble/hashes': 1.8.0
+      '@noble/hashes': 1.8.2
 
   '@fast-csv/format@5.0.8': {}
 
@@ -2205,11 +2201,11 @@ snapshots:
     optionalDependencies:
       markdown-it: 15.0.3
 
-  '@noble/hashes@1.8.0': {}
+  '@noble/hashes@1.8.2': {}
 
   '@paralleldrive/cuid2@2.3.1':
     dependencies:
-      '@noble/hashes': 1.8.0
+      '@noble/hashes': 1.8.2
 
   '@pkgr/core@0.3.6': {}
 
@@ -2235,7 +2231,7 @@ snapshots:
     dependencies:
       '@types/node': 26.6.11
 
-  '@waline/vercel@1.43.9(@noble/hashes@1.8.0)(@types/node@26.6.11)(aws4@1.13.2)(debug@4.4.3)':
+  '@waline/vercel@1.43.9(@noble/hashes@1.8.2)(@types/node@26.6.11)(aws4@1.13.2)(debug@4.4.3)':
     dependencies:
       '@cloudbase/node-sdk': 3.18.8(debug@4.4.3)
       '@koa/cors': 5.0.0
@@ -2252,12 +2248,12 @@ snapshots:
       fast-csv: 5.0.8
       form-data: 4.0.6
       ip2region: 4.0.1
-      jsdom: 31.0.1(@noble/hashes@1.8.0)
+      jsdom: 31.0.1(@noble/hashes@1.8.2)
       jsonwebtoken: 9.0.3
       koa-compose: 4.1.0
       leancloud-storage: 4.15.2
       markdown-it: 15.0.3
-      nodemailer: 10.6.1
+      nodemailer: 10.6.4
       nunjucks: 3.2.4
       phpass: 1.0.0
       prismjs: 1.30.0
@@ -2399,7 +2395,7 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
 
-  brace-expansion@5.1.0:
+  brace-expansion@5.1.4:
     dependencies:
       balanced-match: 4.0.4
 
@@ -2508,10 +2504,10 @@ snapshots:
     dependencies:
       assert-plus: 1.0.0
 
-  data-urls@8.0.0(@noble/hashes@1.8.0):
+  data-urls@8.0.0(@noble/hashes@1.8.2):
     dependencies:
       whatwg-mimetype: 5.0.0
-      whatwg-url: 17.3.0(@noble/hashes@1.8.0)
+      whatwg-url: 17.3.0(@noble/hashes@1.8.2)
     transitivePeerDependencies:
       - '@noble/hashes'
 
@@ -2631,7 +2627,7 @@ snapshots:
 
   fast-safe-stringify@2.1.1: {}
 
-  flatted@3.4.4: {}
+  flatted@3.6.1: {}
 
   follow-redirects@1.16.3(debug@4.4.3):
     optionalDependencies:
@@ -2713,9 +2709,9 @@ snapshots:
     dependencies:
       assert-plus: 1.0.0
 
-  glob@14.0.6:
+  glob@14.0.8:
     dependencies:
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -2753,9 +2749,9 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  html-encoding-sniffer@7.0.0(@noble/hashes@1.8.0):
+  html-encoding-sniffer@7.0.0(@noble/hashes@1.8.2):
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.0)
+      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.2)
     transitivePeerDependencies:
       - '@noble/hashes'
 
@@ -2877,25 +2873,25 @@ snapshots:
 
   jsbn@0.1.1: {}
 
-  jsdom@31.0.1(@noble/hashes@1.8.0):
+  jsdom@31.0.1(@noble/hashes@1.8.2):
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.0)
+      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.2)
       bcp-47: 2.1.2
       bcp-47-match: 2.0.3
-      data-urls: 8.0.0(@noble/hashes@1.8.0)
+      data-urls: 8.0.0(@noble/hashes@1.8.2)
       decimal.js: 10.6.0
-      html-encoding-sniffer: 7.0.0(@noble/hashes@1.8.0)
+      html-encoding-sniffer: 7.0.0(@noble/hashes@1.8.2)
       is-potential-custom-element-name: 1.0.1
       lru-cache: 11.5.4
       parse5: 8.1.1
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
       tough-cookie: 6.1.0
-      undici: 8.14.0
+      undici: 8.14.1
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
-      whatwg-url: 17.3.0(@noble/hashes@1.8.0)
+      whatwg-url: 17.3.0(@noble/hashes@1.8.2)
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - '@noble/hashes'
@@ -2993,7 +2989,7 @@ snapshots:
 
   leancloud-realtime@5.0.0-rc.8:
     dependencies:
-      '@babel/runtime': 7.29.16
+      '@babel/runtime': 7.29.17
       '@leancloud/adapter-types': 3.0.0
       '@leancloud/platform-adapters-browser': 1.5.3
       '@leancloud/platform-adapters-node': 1.6.0
@@ -3013,7 +3009,7 @@ snapshots:
 
   leancloud-storage@4.15.2:
     dependencies:
-      '@babel/runtime-corejs3': 7.29.16
+      '@babel/runtime-corejs3': 7.29.17
       '@leancloud/adapter-types': 5.0.0
       '@leancloud/platform-adapters-browser': 1.5.3
       '@leancloud/platform-adapters-node': 1.6.0
@@ -3065,7 +3061,7 @@ snapshots:
     dependencies:
       date-format: 4.0.14
       debug: 4.4.3
-      flatted: 3.4.4
+      flatted: 3.6.1
       rfdc: 1.4.1
       streamroller: 3.1.5
     transitivePeerDependencies:
@@ -3129,10 +3125,10 @@ snapshots:
 
   mime@2.6.0: {}
 
-  minimatch@11.0.9:
+  minimatch@11.0.10:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.0
+      brace-expansion: 5.1.4
 
   minimatch@3.1.5:
     dependencies:
@@ -3167,7 +3163,7 @@ snapshots:
 
   ms@2.1.3: {}
 
-  mysql2@3.24.6(@types/node@26.6.11):
+  mysql2@3.26.1(@types/node@26.6.11):
     dependencies:
       '@types/node': 26.6.11
       aws-ssl-profiles: 1.1.2
@@ -3175,8 +3171,7 @@ snapshots:
       iconv-lite: 0.7.3
       long: 5.3.2
       lru.min: 1.1.5
-      named-placeholders: 1.1.6
-      sql-escaper: 1.10.0
+      sql-escaper: 1.10.3
 
   mysql@2.18.1:
     dependencies:
@@ -3191,10 +3186,6 @@ snapshots:
       object-assign: 4.1.1
       thenify-all: 1.6.0
 
-  named-placeholders@1.1.6:
-    dependencies:
-      lru.min: 1.1.5
-
   negotiator@0.6.3: {}
 
   node-addon-api@8.9.2: {}
@@ -3205,7 +3196,7 @@ snapshots:
       long-timeout: 0.1.1
       sorted-array-functions: 1.3.0
 
-  nodemailer@10.6.1: {}
+  nodemailer@10.6.4: {}
 
   number-is-nan@1.0.1: {}
 
@@ -3420,7 +3411,7 @@ snapshots:
 
   rimraf@6.1.4:
     dependencies:
-      glob: 14.0.6
+      glob: 14.0.8
       package-json-from-dist: 1.0.1
 
   rss@1.2.2:
@@ -3513,7 +3504,7 @@ snapshots:
 
   split2@4.2.0: {}
 
-  sql-escaper@1.10.0: {}
+  sql-escaper@1.10.3: {}
 
   sqlstring@2.3.1: {}
 
@@ -3757,7 +3748,7 @@ snapshots:
   think-mysql2@2.0.0(@types/node@26.6.11):
     dependencies:
       debug: 2.6.9
-      mysql: mysql2@3.24.6(@types/node@26.6.11)
+      mysql: mysql2@3.26.1(@types/node@26.6.11)
       think-debounce: 1.0.4
       think-helper: 1.3.1
       think-instance: 1.0.2
@@ -3846,11 +3837,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  tldts-core@7.6.3: {}
+  tldts-core@7.6.6: {}
 
-  tldts@7.6.3:
+  tldts@7.6.6:
     dependencies:
-      tldts-core: 7.6.3
+      tldts-core: 7.6.6
 
   toidentifier@1.0.1: {}
 
@@ -3861,7 +3852,7 @@ snapshots:
 
   tough-cookie@6.1.0:
     dependencies:
-      tldts: 7.6.3
+      tldts: 7.6.6
 
   tr46@7.0.0:
     dependencies:
@@ -3895,7 +3886,7 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  undici@8.14.0: {}
+  undici@8.14.1: {}
 
   universalify@0.1.2: {}
 
@@ -3934,9 +3925,9 @@ snapshots:
 
   whatwg-mimetype@5.0.0: {}
 
-  whatwg-url@17.3.0(@noble/hashes@1.8.0):
+  whatwg-url@17.3.0(@noble/hashes@1.8.2):
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.0)
+      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.2)
       tr46: 7.0.0
       webidl-conversions: 8.0.1
     transitivePeerDependencies:
