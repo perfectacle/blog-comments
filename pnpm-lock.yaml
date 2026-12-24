@@ -183,7 +183,7 @@ settings:
 
 overrides:
   request>form-data: 2.5.6
-  axios@<1: 0.35.0
+  axios@<1: 0.36.0
   markdown-it@15: 15.0.3
   dompurify@3: 3.5.0
   follow-redirects@1: 1.16.3
@@ -508,8 +508,8 @@ packages:
   aws4@1.13.2:
     resolution: {integrity: sha512-lHe62zvbTB5eEABUVi/AwVh0ZKY9rMMDhmm+eeyuuUQbQ3+J+fONVQOZyj+DdrvD4BY33uYniyRJ4UJIaSKAfw==}
 
-  axios@0.35.0:
-    resolution: {integrity: sha512-nIDzOGsDEAQZot5aP5ZZ6y/GRDv8woMaDJMab/VxlZIRw0OG6GPbkAMca55+AO1JgvRZquh5pp+RjzBDt0N2fQ==}
+  axios@0.36.0:
+    resolution: {integrity: sha512-CdC6KUc3hxtwTq2iYkZk8EDMXDbT6d5x99FlDajEmh32qHH877fBmRNjGzSs7wKMaIRCOhjYypV1HfRNFP319A==}
 
   balanced-match@1.0.2:
     resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
@@ -1491,9 +1491,6 @@ packages:
     engines: {node: '>=0.8'}
     hasBin: true
 
-  proxy-from-env@1.1.0:
-    resolution: {integrity: sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg==}
-
   psl@1.15.0:
     resolution: {integrity: sha512-JZd3gMVBAVQkSs6HdNZo9Sdo0LNcQeMNP3CozBJb3JYC/QUYZTnKxP+f8oWRX4rHP5EurWxqAHTSwUCjlNKa1w==}
 
@@ -2034,7 +2031,7 @@ snapshots:
       '@cloudbase/types': 2.32.0
       '@cloudbase/wx-cloud-client-sdk': 1.8.11
       agentkeepalive: 4.6.0
-      axios: 0.35.0(debug@4.4.3)
+      axios: 0.36.0(debug@4.4.3)
       form-data: 4.0.6
       http-proxy-agent: 5.0.0
       https-proxy-agent: 5.0.1
@@ -2351,11 +2348,10 @@ snapshots:
 
   aws4@1.13.2: {}
 
-  axios@0.35.0(debug@4.4.3):
+  axios@0.36.0(debug@4.4.3):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3)
       form-data: 4.0.6
-      proxy-from-env: 1.1.0
     transitivePeerDependencies:
       - debug
 
@@ -3329,8 +3325,6 @@ snapshots:
       bytebuffer: 5.0.1
       glob: 7.2.3
       yargs: 3.32.0
-
-  proxy-from-env@1.1.0: {}
 
   psl@1.15.0:
     dependencies:
