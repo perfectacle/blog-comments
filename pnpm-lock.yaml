@@ -184,7 +184,7 @@ settings:
 overrides:
   request>form-data: 2.5.6
   axios@<1: 0.35.0
-  markdown-it@15: 15.0.3
+  markdown-it@15: 15.1.1
   dompurify@3: 3.5.0
   follow-redirects@1: 1.16.3
 
@@ -327,7 +327,7 @@ packages:
     resolution: {integrity: sha512-OS++ECXryTqYD3IQFngmYI5Eag8ZftewAmsFnZ8EqBV+YpoTNVFubb9fFgQDkxdNdDT/oh5wtEzcj1Tu1/BLSQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -336,7 +336,7 @@ packages:
     resolution: {integrity: sha512-GOIvFM0e7ddZ6brLdiBEgVXtZPTQLmSCkinZ/XAtw66mNJo7l5uPblo0/K02YkFAR8hn8h5fK30tRm9YEucZpw==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -345,7 +345,7 @@ packages:
     resolution: {integrity: sha512-O8PTqbGb6f06KcUkIqkTKyaEjVn0WpWgWavKcsnubgPXIJXKDZTlAza0JQ2J4DKqow2yzvVdtVQYYEtbHFQuhg==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -354,7 +354,7 @@ packages:
     resolution: {integrity: sha512-cwf5q2O3AMrCo4nzhkb4bhNhIVmuQxtPa1uK4eheykOjwoJf5WtkjvbAeFp/0BGCGeqh+NnbLTe8fwqGovMn7A==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -363,7 +363,7 @@ packages:
     resolution: {integrity: sha512-84IuVIgLnr5Z+E7V3QdxSkYxMkakFAGh4rePHjxEDO7C8Uu1YA7OAp68uqS+ebpscf18hfpLp0BLw3ttO03gNg==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -372,7 +372,7 @@ packages:
     resolution: {integrity: sha512-wS988A1wN9u2FAp5+jWmd6T+FEntTBUhtaGEn424o/b+4Fg4ANOvSf5Xxg1IyE5MG7svuL46aE9Y0tJbqGKo2Q==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -381,7 +381,7 @@ packages:
     resolution: {integrity: sha512-/wi6XcPdn0ieMWj+1CB1y1FWrCvhnc+GbsNcub39lxKElmAM55c9jgKGsenPfJEP8zbEiKXCIsxtSKqkraYY7w==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -390,7 +390,7 @@ packages:
     resolution: {integrity: sha512-U0Uzu8XJYqFITYZpN6nwP8zBDzB2MoF3k37WbCgDn7BO/J8bPLGgyWAb6sw127klGjXlrMr6hbeAuhQQ7cYFhw==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -399,7 +399,7 @@ packages:
     resolution: {integrity: sha512-M/m0WQkdF4Kl7Ld5hxn6h5t3hSycMgQpgePjh4FCFcJz2Guowly9dW2kRjYly1H97XAun9gA96UpQum7ncAw4w==}
     engines: {node: '>=22'}
     peerDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
     peerDependenciesMeta:
       markdown-it:
         optional: true
@@ -1137,8 +1137,8 @@ packages:
   leancloud-storage@4.15.2:
     resolution: {integrity: sha512-zvlfeG2aq25lFZ+2pvo0KoMf3jDuR0ThzLivCj5Yv3yhZf2i/BL5fypW+0IqRh6YSFkJ731iHHfq7FIPhxdHpw==}
 
-  linkify-it@6.1.0:
-    resolution: {integrity: sha512-wJ/TwpSDTLepCrQoYWYIExIKg5Zchex2Nn5yk2mFnB+6PtdkHtyLx742md9csRjjOnGkKIS/RrbY7l8D6gT9Vw==}
+  linkify-it@6.1.2:
+    resolution: {integrity: sha512-cSnsAHdN6l53Dnq8OWZhivjOtShE/c39QDt891RYmA8KLN9Wt8szHE63V8Z7b2tTADnFnp5/i/Y07DHRzEUnTQ==}
 
   localstorage-memory@1.0.3:
     resolution: {integrity: sha512-t9P8WB6DcVttbw/W4PIE8HOqum8Qlvx5SjR6oInwR9Uia0EEmyUeBh7S+weKByW+l/f45Bj4L/dgZikGFDM6ng==}
@@ -1201,8 +1201,8 @@ packages:
     resolution: {integrity: sha512-5J9ysMYUpYIg9RF2vJpy9SinEmSviFSe0GyPpCQ4L5QSkLAgeLXlTAOu2ZwWUU5m+0SBl6gUU1R1ZQB3aKypfA==}
     engines: {bun: '>=1.0.0', deno: '>=1.30.0', node: '>=8.0.0'}
 
-  markdown-it@15.0.3:
-    resolution: {integrity: sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==}
+  markdown-it@15.1.1:
+    resolution: {integrity: sha512-WFl3qzM6UE+l16RsKrMG36JkOZKNiKWqnhDvw5ImDyMyqsxYET5IZa8sl1q2I3kal99j+9MKi8xmvIaQ4DG2xg==}
     hasBin: true
 
   math-intrinsics@1.1.0:
@@ -2146,64 +2146,64 @@ snapshots:
 
   '@mattiasbuelens/web-streams-adapter@0.1.0': {}
 
-  '@mdit/helper@1.2.1(markdown-it@15.0.3)':
+  '@mdit/helper@1.2.1(markdown-it@15.1.1)':
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
-  '@mdit/plugin-emoji@1.3.0(markdown-it@15.0.3)':
+  '@mdit/plugin-emoji@1.3.0(markdown-it@15.1.1)':
     dependencies:
-      '@mdit/helper': 1.2.1(markdown-it@15.0.3)
+      '@mdit/helper': 1.2.1(markdown-it@15.1.1)
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
-  '@mdit/plugin-inline-rule@2.2.5(markdown-it@15.0.3)':
+  '@mdit/plugin-inline-rule@2.2.5(markdown-it@15.1.1)':
     dependencies:
-      '@mdit/helper': 1.2.1(markdown-it@15.0.3)
+      '@mdit/helper': 1.2.1(markdown-it@15.1.1)
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
-  '@mdit/plugin-katex@1.2.1(markdown-it@15.0.3)':
+  '@mdit/plugin-katex@1.2.1(markdown-it@15.1.1)':
     dependencies:
-      '@mdit/plugin-tex': 1.3.0(markdown-it@15.0.3)
+      '@mdit/plugin-tex': 1.3.0(markdown-it@15.1.1)
       katex: 0.19.1
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
-  '@mdit/plugin-mathjax@2.1.1(markdown-it@15.0.3)':
+  '@mdit/plugin-mathjax@2.1.1(markdown-it@15.1.1)':
     dependencies:
       '@mathjax/mathjax-newcm-font': 4.1.3
       '@mathjax/src': 4.1.3
-      '@mdit/plugin-tex': 1.3.0(markdown-it@15.0.3)
+      '@mdit/plugin-tex': 1.3.0(markdown-it@15.1.1)
       synckit: 0.12.3
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
-  '@mdit/plugin-spoiler@2.2.1(markdown-it@15.0.3)':
+  '@mdit/plugin-spoiler@2.2.1(markdown-it@15.1.1)':
     dependencies:
-      '@mdit/helper': 1.2.1(markdown-it@15.0.3)
-      '@mdit/plugin-inline-rule': 2.2.5(markdown-it@15.0.3)
+      '@mdit/helper': 1.2.1(markdown-it@15.1.1)
+      '@mdit/plugin-inline-rule': 2.2.5(markdown-it@15.1.1)
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
-  '@mdit/plugin-sub@1.2.1(markdown-it@15.0.3)':
+  '@mdit/plugin-sub@1.2.1(markdown-it@15.1.1)':
     dependencies:
-      '@mdit/helper': 1.2.1(markdown-it@15.0.3)
-      '@mdit/plugin-inline-rule': 2.2.5(markdown-it@15.0.3)
+      '@mdit/helper': 1.2.1(markdown-it@15.1.1)
+      '@mdit/plugin-inline-rule': 2.2.5(markdown-it@15.1.1)
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
-  '@mdit/plugin-sup@1.2.1(markdown-it@15.0.3)':
+  '@mdit/plugin-sup@1.2.1(markdown-it@15.1.1)':
     dependencies:
-      '@mdit/helper': 1.2.1(markdown-it@15.0.3)
-      '@mdit/plugin-inline-rule': 2.2.5(markdown-it@15.0.3)
+      '@mdit/helper': 1.2.1(markdown-it@15.1.1)
+      '@mdit/plugin-inline-rule': 2.2.5(markdown-it@15.1.1)
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
-  '@mdit/plugin-tex@1.3.0(markdown-it@15.0.3)':
+  '@mdit/plugin-tex@1.3.0(markdown-it@15.1.1)':
     dependencies:
-      '@mdit/helper': 1.2.1(markdown-it@15.0.3)
+      '@mdit/helper': 1.2.1(markdown-it@15.1.1)
     optionalDependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
 
   '@noble/hashes@1.8.0': {}
 
@@ -2241,12 +2241,12 @@ snapshots:
       '@koa/cors': 5.0.0
       '@mathjax/mathjax-tex-font': 4.1.3
       '@mathjax/src': 4.1.3
-      '@mdit/plugin-emoji': 1.3.0(markdown-it@15.0.3)
-      '@mdit/plugin-katex': 1.2.1(markdown-it@15.0.3)
-      '@mdit/plugin-mathjax': 2.1.1(markdown-it@15.0.3)
-      '@mdit/plugin-spoiler': 2.2.1(markdown-it@15.0.3)
-      '@mdit/plugin-sub': 1.2.1(markdown-it@15.0.3)
-      '@mdit/plugin-sup': 1.2.1(markdown-it@15.0.3)
+      '@mdit/plugin-emoji': 1.3.0(markdown-it@15.1.1)
+      '@mdit/plugin-katex': 1.2.1(markdown-it@15.1.1)
+      '@mdit/plugin-mathjax': 2.1.1(markdown-it@15.1.1)
+      '@mdit/plugin-spoiler': 2.2.1(markdown-it@15.1.1)
+      '@mdit/plugin-sub': 1.2.1(markdown-it@15.1.1)
+      '@mdit/plugin-sup': 1.2.1(markdown-it@15.1.1)
       akismet: 2.0.7
       dompurify: 3.5.0
       fast-csv: 5.0.8
@@ -2256,7 +2256,7 @@ snapshots:
       jsonwebtoken: 9.0.3
       koa-compose: 4.1.0
       leancloud-storage: 4.15.2
-      markdown-it: 15.0.3
+      markdown-it: 15.1.1
       nodemailer: 10.6.1
       nunjucks: 3.2.4
       phpass: 1.0.0
@@ -3031,7 +3031,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  linkify-it@6.1.0:
+  linkify-it@6.1.2:
     dependencies:
       uc.micro: 3.0.0
 
@@ -3081,11 +3081,11 @@ snapshots:
 
   lru.min@1.1.5: {}
 
-  markdown-it@15.0.3:
+  markdown-it@15.1.1:
     dependencies:
       argparse: 3.0.4
       entities: 8.1.0
-      linkify-it: 6.1.0
+      linkify-it: 6.1.2
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 3.0.0
