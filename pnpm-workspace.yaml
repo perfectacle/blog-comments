@@ -15,7 +15,7 @@ overrides:
   # Only the CloudBase storage adapter uses 0.x; 0.34 clears its advisories without leaving the 0.x API.
   axios@<1: 0.36.0
   # GHSA-gfr2-rv44-r23c (comment rendering). Reached as a peer of @mdit/*, which a lockfile refresh never re-resolves.
-  markdown-it@15: 15.0.3
+  markdown-it@15: 15.2.1
   # GHSA-mrwp-f3q8-3g9p; pinned by the audit workflow.
   follow-redirects@1: 1.16.3
 
