@@ -191,7 +191,21 @@ jobs:
     needs: [verify, test, actionlint, zizmor]
     runs-on: ubuntu-26.04-arm
     timeout-minutes: 2
+    permissions:
+      actions: read
     steps:
       - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped')
         run: exit 1
-      - run: echo ok
+
+      # A job that never got a runner slips past the check above, though the API reports it as cancelled. So ask the
+      # API too, and accept nothing but success.
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs?per_page=100" \
+            --jq '.jobs[] | select(.name != "ci-ok") | "\(.name): \(.conclusion)"' | tee "$RUNNER_TEMP/jobs.txt"
+          [ -s "$RUNNER_TEMP/jobs.txt" ]
+          if grep -vE ': success$' "$RUNNER_TEMP/jobs.txt"; then
+            echo '::error::the jobs above did not succeed'
+            exit 1
+          fi
