@@ -885,8 +885,8 @@ packages:
   getpass@0.1.7:
     resolution: {integrity: sha512-0fzj9JxOLfJ+XGLhR8ze3unN0KZCgZwiSSDz168VERjK8Wl8kVSdcu2kspd4s4wtAa1y/qrVRiAA0WclVsu0ng==}
 
-  glob@15.0.14:
-    resolution: {integrity: sha512-JkjkvDiWnQ5FkEJrS8ttopgKak3MZMshiBVQBEEiisSdiw1bcE8rGmAz/WkfLXNU9XljJwpWyqvZQIlyg5YTgw==}
+  glob@15.0.15:
+    resolution: {integrity: sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==}
     engines: {node: 20 || >=22}
 
   glob@7.2.3:
@@ -1372,8 +1372,8 @@ packages:
     resolution: {integrity: sha512-AVbw3UJ2e9bq64vSaS9Am0fje1Pa8pbGqTTsmXfaIiMpnr5DlDhfJOuLj9Sf95ZPVDAUerDfEk88MPmPe7UCQg==}
     engines: {node: '>=0.10.0'}
 
-  path-scurry@4.1.5:
-    resolution: {integrity: sha512-yVN2n74Tx+DidAeKDI3u4qjpzNdlbCKQOYZD9pXJ1AD2FiT/ND3t6Mgvh+bMob/wmJMvY3W2dxHHA39EYmx0NA==}
+  path-scurry@4.1.6:
+    resolution: {integrity: sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==}
     engines: {node: 20 || >=22}
 
   path-to-regexp@1.9.0:
@@ -2676,10 +2676,10 @@ snapshots:
     dependencies:
       assert-plus: 1.0.0
 
-  glob@15.0.14:
+  glob@15.0.15:
     dependencies:
       minimatch: 11.0.27
-      path-scurry: 4.1.5
+      path-scurry: 4.1.6
 
   glob@7.2.3:
     dependencies:
@@ -3200,7 +3200,7 @@ snapshots:
 
   path-is-absolute@1.0.1: {}
 
-  path-scurry@4.1.5: {}
+  path-scurry@4.1.6: {}
 
   path-to-regexp@1.9.0:
     dependencies:
@@ -3350,7 +3350,7 @@ snapshots:
 
   rimraf@6.1.6:
     dependencies:
-      glob: 15.0.14
+      glob: 15.0.15
       package-json-from-dist: 1.0.1
 
   rss@1.2.2:
