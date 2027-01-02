@@ -6,8 +6,6 @@ minimumReleaseAgeExcludePrune: true
 nodeLinker: hoisted
 
 allowBuilds:
-  # Only backs Waline's SQLite storage; this server uses PostgreSQL.
-  better-sqlite3: false
   # The postinstall script only prints a funding banner.
   core-js-pure: false
 
@@ -18,14 +16,12 @@ overrides:
   axios@<1: 0.35.0
   # GHSA-gfr2-rv44-r23c (comment rendering). Reached as a peer of @mdit/*, which a lockfile refresh never re-resolves.
   markdown-it@15: 15.0.3
-  # GHSA-cg2g-xh64-v4q7, GHSA-mrv2-3pqr-j5jr. @waline/vercel pins 3.4.16 exactly and sanitizes rendered comments with it.
-  dompurify@3: 3.5.0
   # GHSA-mrwp-f3q8-3g9p; pinned by the audit workflow.
   follow-redirects@1: 1.16.3
 
 auditConfig:
-  # Advisories with no fix in the dependency's major, in storage adapters that only run when their own credentials
-  # are set. This server stores comments in PostgreSQL, so neither is ever called.
+  # Advisories with no fix in the dependency's major, in a storage adapter that only runs when its own credentials
+  # are set. This server stores comments in PostgreSQL, so it is never called.
   ignoreGhsas:
     # protobufjs 5 via leancloud-storage (LeanCloud adapter); fixes need protobufjs 7.
     - GHSA-66ff-xgx4-vchm
@@ -34,5 +30,3 @@ auditConfig:
     - GHSA-jvwf-75h9-cwgg
     - GHSA-wcpc-wj8m-hjx6
     - GHSA-xq3m-2v4x-88gg
-    # lodash.set via @cloudbase/database (CloudBase adapter); unmaintained, no patched release.
-    - GHSA-p6mc-m468-83gw

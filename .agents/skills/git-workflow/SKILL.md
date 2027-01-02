@@ -27,7 +27,7 @@ description: 코드·설정을 바꾸기 전에(워크트리·브랜치), 커밋
    완료: `git worktree list` 에 새 워크트리가 있고, 그 안에서 `git log -1 origin/main` 이 HEAD 와 같다.
 2. **커밋한다** — 커밋은 서명해야 한다. 서명이 없거나 GitHub 이 검증하지 못하면 push 가 거부된다. 메시지는 한국어로, 첫 줄은 무엇을 바꿨는지, 본문은 왜 바꿨는지와 이전 문제를 쓴다.
    완료: `git log -1 --format='%G?'` 가 `G` 다.
-3. **로컬 검증을 끝낸다** — `pnpm format:check`, `pnpm run audit`(그냥 `pnpm audit` 은 pnpm 내장 명령이라 수준 옵션 없이 돌아 실패한다), smoke 테스트([waline-server 절차](../waline-server/SKILL.md#절차)).
+3. **로컬 검증을 끝낸다** — `pnpm format:check`, `pnpm run audit`(그냥 `pnpm audit` 은 pnpm 내장 명령이라 개발용 의존성과 낮은 수준까지 검사해 실패한다), smoke 테스트([waline-server 절차](../waline-server/SKILL.md#절차)).
    완료: 전부 통과.
 4. **PR 을 올리고 자동 머지를 건다** — `gh pr create --base main` 후 `gh pr merge --auto --merge`. merge 커밋으로 넣어 PR 단위 이력을 남긴다. squash·rebase 는 꺼져 있다. 본문에는 무엇을·왜·어떻게 검증했는지와, 댓글 사용자가 알아챌 변화(아이콘 변경 등)를 쓴다.
    에이전트 권한 설정이 `gh pr merge` 를 막으면 우회하지 말고, 사용자가 직접 실행할 명령을 넘긴다.
